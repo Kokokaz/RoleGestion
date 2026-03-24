@@ -1,0 +1,11 @@
+api-version: 1.21.10
+api: 1.21.10;
+name: RoleGestion
+version: 1.0;
+author: Kokokaz
+main: fr.kokokaz.roleGestion.Main
+
+commands:
+  RG-openGUI:
+    description: Ceci est une commande pour ouvrir la GUI de gestion du plugin
+    permission: /RG-openGUI

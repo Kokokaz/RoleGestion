@@ -1,0 +1,19 @@
+FAIT - Faire fonctionner le bouton retour de PlayerConfGUI
+FAIT - Déplacer dans ruleConf l'ouverture de la GUI pour changer l'icon + en rajouter un pour modifier le bloc cassé/posé 
+FAIT - ajouter le bouton pour changer le nom d'un role -> faire en sorte que ça change seulement si tu save
+FAIT - Ajouter le bouton pour changer l'icon d'un role et le faire fonctionner -> faire en sorte que ça change seulement si tu save
+FAIT - lors de l'ouverture des ruleConf, il doit y avoir un soucis entre l'affichage et les données
+Remplacé par le btn retour - Faire correspondre les boutons "annuler" et "supprimer" en fonction de la GUI qui l'a ouverte
+
+Faire fonctionner les boutons "ajouter" sur les GUI
+Faire fonctionner les boutons "supprimer" sur les GUI
+
+Quand PlayerConf ajoute un role ou RoleConf ajoute une régle, pas la peine d'ouvrir la GUI, l'add direct et réouvrir l'ancienne GUI
+
+Completez et ajouter des fonctions aux descriptions des objets {
+Main GUI :
+	changer les couleurs
+	retirer les desc des objets de bases
+RoleConf, RuleConf
+	mettre le nom changé avant save sur la desc de la tête pour changer de nom
+}
